@@ -73,4 +73,16 @@ x3 : h1, h3에만 해당
 
 ![image](https://user-images.githubusercontent.com/101063108/157349881-8b152230-90ba-499f-8634-10f47dac1f03.png)
 
-> Instance
+> Instance (positive한 사례들)
+* x1 : <Sunny, Warm, Normal, Strong, Warm, Same>
+* x2 : <Sunny, Warm, Normal, Light, Warm, Same>
+* x3 : <Sunny, Warm, Normal, Strong, Warm, Change>
+
+> Hypotheses
+* h0 = <Ø, Ø, Ø, Ø, Ø, Ø>
+* h1 : <Sunny, Warm, Normal, Strong, Warm, Same>
+* h1,2,3 : <Sunny, Warm, Normal, ?, Warm, Same>
+* h1,2,3, 4 : <Sunny, Warm, Normal, ?, Warm, ?>
+
+![image](https://user-images.githubusercontent.com/101063108/157393138-933200b1-81a8-4b28-9239-8a80122c5c3e.png)
+
