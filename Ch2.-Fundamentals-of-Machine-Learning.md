@@ -303,4 +303,43 @@ x0를 1이라는 dummy variable을 붙여준다면, 𝜃0은 summation에 포함
 
 이제 𝜃를 최적화해보자.
 
+### Optimized 𝜃
+
+위의 𝜃 hat의 식을 극값, 즉 미분을 활용한다.
+
+![image](https://user-images.githubusercontent.com/101063108/157532292-388a5530-cbc9-4fb9-b860-b829e40c8423.png)
+
+우리는 X, Y값을 알고있으므로 𝜃를 구할 수 있다.
+
+housing data에 대해서 linear regression을 해보자. (첫번째 feature)
+
+![image](https://user-images.githubusercontent.com/101063108/157533388-449b3cf1-bde2-43a8-abd0-e1c8eee6bc35.png)
+
+
+Red : dependent variable의 분포 (f)
+
+x라고 하는 하나의 값에 대해서 𝜃는 두개가 나온다. (dummy variable로 들어간것 하나: 𝜃0, feature에 대해서 하나: 𝜃1)
+
+blue: 𝜃0에 의해 절편, 𝜃1에 의해 기울기가 생성되어 linear하게 만들어짐. (f hat)
+
+뒤에 있는 부분까지 표현하기 위해서는 linear한 가정을 수정해야한다.
+
+![image](https://user-images.githubusercontent.com/101063108/157534538-c30c6cf0-8d7e-4a04-a80d-312dc69f3efc.png)
+
+![image](https://user-images.githubusercontent.com/101063108/157534939-fbfe4fc3-5175-473c-a63f-6a8b506712ba.png)
+
+위의 linear regression이랑 같지만 x값을 x의 제곱, 세제곱,... 해서 수를 늘려주는 부분이 추가 된 것. (선형이 아님)
+
+![image](https://user-images.githubusercontent.com/101063108/157535330-a8797ccc-dbb5-4c6e-a244-0f98af110396.png)
+
+    red의 trend에 더 잘 맞음. 그러나 뒤의 부분이 관측치의 수가 적은데 이를 위해 승수를 높인다는 것은 노드를 늘리는 것(트리 사이즈를 키우는 것)과 같다. 기존에 있는 것은 잘 설명 할 수 있지만, 미래에 올 값에 대해 잘 설명 할지는 의문.
+
+
+### Limitations
+
+* data set이 많아지면 많아질수록 모델이 복잡해지고 에러가 늘어날 것
+* 한계가 있는 모델들이지만 기초가 되는 모델.
+
+
+
 
